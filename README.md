@@ -1,124 +1,163 @@
-Sina Parekari
+SINA PAREKARI
 
 Python Backend Developer
 
-Hi! I'm Sina, a Computer Engineering student at the University of Tabriz, focused on Python backend development and building web applications.
-
-I enjoy designing backend systems, developing RESTful APIs, working with relational databases, and solving software engineering challenges.
-
-Currently, I'm focused on improving my backend engineering skills through practical projects and exploring software architecture, database optimization, and application deployment.
+Email: sinaparekari@gmail.com
+Phone: +98 914 740 8391
+GitHub: https://github.com/SinaParekari
 
 ---
 
-Technical Skills
+PROFESSIONAL SUMMARY
 
-Languages
+Python Backend Developer specializing in Django and Django REST Framework, with hands-on experience in developing RESTful APIs, designing relational databases, and implementing complex business logic.
 
-- Python
-- Java
-- JavaScript
+Developed PEYVAND, a full-stack network and sales management platform featuring member management, multi-level referral networks, financial workflows, and commission calculation systems.
+
+Interested in backend architecture, clean code, database optimization, and building maintainable and reliable web applications. Continuously expanding technical knowledge through practical software engineering projects.
+
+---
+
+TECHNICAL SKILLS
+
+Programming Languages
+
+- Python — Advanced
+- Java — Intermediate
+- JavaScript — Basic
 
 Backend Development
 
 - Django
-- Django REST Framework
-- RESTful APIs
+- Django REST Framework (DRF)
+- RESTful API Design
 - JWT Authentication
+- Role-Based Access Control (RBAC)
 - Service-Layer Architecture
+- Django ORM
 
 Databases
 
 - PostgreSQL
 - SQLite
+- Relational Database Design
 - SQL
 
-Frontend
-
-- React
-- Tailwind CSS
-- HTML
-- CSS
-
-DevOps & Tools
+DevOps & Deployment
 
 - Docker
 - Docker Compose
+- Dockerfile
+- Docker Networking & Volumes
 - Nginx
 - Gunicorn
+- Containerization
+
+Frontend Development
+
+- React
+- Tailwind CSS
+- HTML & CSS
+
+Development Tools
+
 - Git
 - GitHub
 - Postman
+- Swagger / OpenAPI
 
-Computer Architecture
+Computer Architecture & Hardware
 
 - Verilog HDL
-- MIPS Processor Design
+- MIPS Single-Cycle Processor
+- MIPS Multi-Cycle Processor
+- Datapath and Control Unit Design
 
 ---
 
-Featured Projects
+SELECTED PROJECTS
 
-PEYVAND — Network & Sales Management Platform
+1. PEYVAND — Network & Sales Management Platform
 
-A full-stack platform designed to manage multi-level business networks, members, sales operations, and financial workflows.
+Type: Full-Stack Software Engineering Project
 
-Technologies: Python, Django, Django REST Framework, PostgreSQL, React, Tailwind CSS, Docker
+Technologies: Python, Django, Django REST Framework, PostgreSQL, React, JavaScript, Tailwind CSS, JWT, Docker, Docker Compose, Nginx
 
-Highlights:
+Designed and developed a full-stack platform for managing multi-level business networks, sales operations, member relationships, and financial workflows.
 
-- Unilevel referral network management.
-- Member registration and approval workflows.
-- Customer and order management.
-- Wallet and financial transaction management.
-- Unilevel, Matching Bonus, and Rank Bonus systems.
-- Membership ranks and performance evaluation.
-- JWT authentication and role-based access control.
-- Docker-based application setup.
+Key Features & Implementations
 
-Repository: "PEYVAND" (https://github.com/SinaParekari/peyvand-code)
+- Member registration, authentication, and account approval workflows.
+- Unilevel referral network management and sponsor relationships.
+- Product catalog, customer management, and order processing.
+- Digital wallet and financial transaction management.
+- Wallet top-up and payout request workflows.
+- Commission calculation systems, including Unilevel Commission, Matching Bonus, and Rank Bonus.
+- Membership rank management and performance evaluation.
+- Role-based access control and API permission management.
+- Payment gateway integration using Zibal.
 
-Silky — E-commerce Backend
+Backend Engineering
 
-A Django-based backend project providing APIs for essential e-commerce functionality.
+- Implemented service-layer architecture to separate business logic from API views.
+- Designed RESTful APIs using Django REST Framework.
+- Applied database transactions and atomic operations for financial workflows.
+- Used PostgreSQL and Django ORM for relational data management.
+- Implemented JWT-based authentication and authorization.
+- Designed modular backend components for maintainability.
+- Containerized application services using Docker and Docker Compose.
+- Configured Nginx and Gunicorn within the deployment architecture.
+
+Repository: https://github.com/SinaParekari/peyvand-code
+
+---
+
+2. Silky — E-commerce Backend
 
 Technologies: Python, Django, Django REST Framework, PostgreSQL
 
-Highlights:
+Developed an e-commerce backend providing RESTful APIs for core online shopping operations.
 
-- User authentication and management.
+Key Features
+
+- User management and authentication.
 - Product and category management.
 - Shopping cart functionality.
-- Customer address management.
-- RESTful API development.
+- User address management.
+- Relational database design.
+- API development and authorization.
+- Git-based version control.
 
-MIPS Processor Design
+GitHub: https://github.com/SinaParekari
 
-Implementation of single-cycle and multi-cycle MIPS processor architectures using Verilog HDL.
+---
 
-Highlights:
+3. MIPS Processor Design
 
-- Datapath design.
+Technologies: Verilog HDL
+
+Designed and implemented MIPS processor architectures as part of computer engineering studies.
+
+Key Implementations
+
+- Single-Cycle Processor implementation.
+- Multi-Cycle Processor implementation.
+- Datapath architecture design.
 - Control Unit implementation.
 - Processor simulation and testing.
 
 ---
 
-Education
+EDUCATION
 
-B.Sc. in Computer Engineering
+Bachelor of Science in Computer Engineering
+
 University of Tabriz
-Currently studying — 7th Semester
+Currently Studying — 7th Semester
 
 ---
 
-Languages
+LANGUAGES
 
 - Persian — Native
 - English — Upper-Intermediate
-
----
-
-Connect With Me
-
-- GitHub: "SinaParekari" (https://github.com/SinaParekari)
-- Email: "sinaparekari@gmail.com" (mailto:sinaparekari@gmail.com)
