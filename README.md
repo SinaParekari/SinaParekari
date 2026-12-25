@@ -1,115 +1,124 @@
-# Sina Parekari
+Sina Parekari
 
-## Python Backend Developer
+Python Backend Developer
 
----
+Hi! I'm Sina, a Computer Engineering student at the University of Tabriz, focused on Python backend development and building web applications.
 
-## 📞 Contact Information
+I enjoy designing backend systems, developing RESTful APIs, working with relational databases, and solving software engineering challenges.
 
-- 📧 **Email:** sinaparekari@gmail.com
-- 📱 **Phone / Telegram:** 09147408391
-- 💻 **GitHub:** https://github.com/SinaParekari
+Currently, I'm focused on improving my backend engineering skills through practical projects and exploring software architecture, database optimization, and application deployment.
 
 ---
 
-# About Me
+Technical Skills
 
-Backend Developer focused on **Python** and **Django**, passionate about designing and developing web applications, software architecture, and solving technical challenges.
+Languages
 
-Experienced in developing **RESTful APIs**, database design, e-commerce backend development, and implementing **MIPS processors** using **Verilog HDL**.
+- Python
+- Java
+- JavaScript
 
-Continuously learning new technologies and recently expanding my skills in **Docker** and software deployment. Interested in contributing to real-world projects and building scalable backend systems.
-
----
-
-# Technical Skills
-
-## Programming Languages
-
-- Python (Advanced)
-- Java (Intermediate)
-
-## Backend Development
+Backend Development
 
 - Django
-- Django REST Framework (DRF)
-- Django Template Engine
-- RESTful API Design
+- Django REST Framework
+- RESTful APIs
+- JWT Authentication
+- Service-Layer Architecture
 
-## Databases
+Databases
 
 - PostgreSQL
 - SQLite
+- SQL
 
-## DevOps (Beginner)
+Frontend
+
+- React
+- Tailwind CSS
+- HTML
+- CSS
+
+DevOps & Tools
 
 - Docker
-- Dockerfile
-- Docker Volumes
-- Docker Networking
-- Containerization Basics
-
-## Tools
-
+- Docker Compose
+- Nginx
+- Gunicorn
 - Git
 - GitHub
-- Docker
+- Postman
 
-## Hardware & Computer Architecture
+Computer Architecture
 
 - Verilog HDL
-- MIPS Single-Cycle Processor
-- MIPS Multi-Cycle Processor
-
-## Other
-
-- JavaFX
+- MIPS Processor Design
 
 ---
 
-# Selected Projects
+Featured Projects
 
-## Silky — E-commerce Backend
+PEYVAND — Network & Sales Management Platform
 
-**Technologies:** Python, Django, Django REST Framework, PostgreSQL
+A full-stack platform designed to manage multi-level business networks, members, sales operations, and financial workflows.
 
-### Features
+Technologies: Python, Django, Django REST Framework, PostgreSQL, React, Tailwind CSS, Docker
 
-- E-commerce backend development
-- RESTful API implementation
-- User management
-- Product & category management
-- Shopping cart system
-- User address management
-- Database design
-- Authentication & authorization
-- Version control using Git
+Highlights:
+
+- Unilevel referral network management.
+- Member registration and approval workflows.
+- Customer and order management.
+- Wallet and financial transaction management.
+- Unilevel, Matching Bonus, and Rank Bonus systems.
+- Membership ranks and performance evaluation.
+- JWT authentication and role-based access control.
+- Docker-based application setup.
+
+Repository: "PEYVAND" (https://github.com/SinaParekari/peyvand-code)
+
+Silky — E-commerce Backend
+
+A Django-based backend project providing APIs for essential e-commerce functionality.
+
+Technologies: Python, Django, Django REST Framework, PostgreSQL
+
+Highlights:
+
+- User authentication and management.
+- Product and category management.
+- Shopping cart functionality.
+- Customer address management.
+- RESTful API development.
+
+MIPS Processor Design
+
+Implementation of single-cycle and multi-cycle MIPS processor architectures using Verilog HDL.
+
+Highlights:
+
+- Datapath design.
+- Control Unit implementation.
+- Processor simulation and testing.
 
 ---
 
-## MIPS Processor Design
+Education
 
-**Technologies:** Verilog HDL
-
-### Features
-
-- Single-Cycle Processor implementation
-- Multi-Cycle Processor implementation
-- Datapath design
-- Control Unit design
-- Processor simulation and testing
+B.Sc. in Computer Engineering
+University of Tabriz
+Currently studying — 7th Semester
 
 ---
 
-# Education
-
-## Bachelor of Computer Engineering
-
-**University of Tabriz**
-
----
-
-# Languages
+Languages
 
 - Persian — Native
-- English — Intermediate
+- English — Upper-Intermediate
+
+---
+
+Connect With Me
+
+- GitHub: "SinaParekari" (https://github.com/SinaParekari)
+- Email: "sinaparekari@gmail.com" (mailto:sinaparekari@gmail.com)
